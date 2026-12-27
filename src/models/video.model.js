@@ -20,7 +20,7 @@ const videoSchema = new Schema(
             type: String, 
             required: true
         },
-        duration: {
+        duration: {//cloudinary url
             type: Number,
             required: true
         },

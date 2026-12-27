@@ -1,4 +1,5 @@
-import mongoose, {Schema} from "mongoose";
+import mongoose, {Schema} from "mongoose";// destructuring Schema from mongoose
+
 import jwt from "jsonwebtoken"
 import bcrypt from "bcrypt"
 
@@ -36,7 +37,7 @@ const userSchema = new Schema(
        watchHistory:[
         {
             type:Schema.Types.ObjectId,
-            ref: "Video"
+            ref: "Video"//reference to the video model
         }
        ],
        password: {
@@ -89,4 +90,4 @@ userSchema.methods.generateRefreshToken = function(){
 }
 
 
-export const User = mongoose.model("User", userSchema)
+export const User = mongoose.model("User", userSchema)//
